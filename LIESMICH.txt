@@ -1,0 +1,6 @@
+AGO-Navigator als App (PWA)
+1. Den ganzen Ordner auf einen Webspace mit HTTPS legen (z. B. GitHub Pages oder Netlify).
+2. Die Adresse einmal in Safari auf dem iPhone öffnen (mit Internet).
+3. Teilen -> Zum Home-Bildschirm. Danach funktioniert die App offline.
+Aktualisierung: neue Dateien hochladen und in sw.js die Version (ago-nav-2026-1) erhöhen.
+Stand der Leitlinie: AGO Guidelines Breast 2026.1D. Orientierungshilfe, keine Therapieentscheidung.
